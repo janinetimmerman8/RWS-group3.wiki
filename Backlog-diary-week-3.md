@@ -1,7 +1,11 @@
+Project owner: Joey - 
+
+Sprint planning on Wednesday 20-9
+
 | Activity  | Time | Priority | Responsible | Done? | Remarks |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 |Continue finishing tasks from week 2 | 20 hours | high |  Everyone |  |  
 | Explore the first optimization method (frequency based) | 20 hours | high | Syakal |  |  |
 | Explore the second optimization method (neural network) | 20 hours | high | Chen, Joey | |
-| Calculate the average travel time for road section and find necessary data | 20 hours | high | Janine |  | |
+| Calculate minimum travel time based on max speed data | 8 hours | high | Janine | Done | Made some estimations to fill in missing data. (Adjacent road section have same speed, if there is no value. This was done with ~900 road sections. Road sections without any adjacent speed data got a speed of 100 km/h. This was done with 32 entries.) |
 
