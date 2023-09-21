@@ -1,4 +1,5 @@
 Project owner: Janine
+
 Sprint planning on Wednesday 13-9
 
 | Activity  | Time | Priority | Responsible | Done? | Remarks |
