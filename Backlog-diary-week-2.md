@@ -1,3 +1,6 @@
+Project owner: Janine
+Sprint planning on Wednesday 13-9
+
 | Activity  | Time | Priority | Responsible | Done? | Remarks |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Make descriptive statistics of the accident data, further filter the data, visualize the data. | 20 hours | high | Honghao Zhao, Joey Yan | Mostly Done | | failed to mark accidents number and accident average duration time in the road map... Because I face difficulty in mapping the road number and geomertric information|
