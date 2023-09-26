@@ -2,7 +2,7 @@ Project owner: Joey -
 
 Sprint planning on Wednesday 20-9
 
-| Activity  | Time | Priority | Responsible | Done? | Remarks |
+| Activity  | Time | Priority | Responsible | Done | Remarks |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 |Continue finishing tasks from week 2 | 20 hours | high |  Everyone |  |  
 | Explore the first optimization method (frequency based) | 20 hours | high | Syakal |  |  |
