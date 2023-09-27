@@ -8,5 +8,5 @@ Sprint planning on Wednesday 20-9
 | Explore the first optimization method (frequency based) | 20 hours | high | Syakal |  |  |
 | Explore the second optimization method (neural network) | 20 hours | high | Chen, Joey | |
 | Calculate minimum travel time based on max speed data | 8 hours | high | Janine | Done | Made some estimations to fill in missing data. (Adjacent road section have same speed, if there is no value. This was done with ~900 road sections. Road sections without any adjacent speed data got a speed of 100 km/h. This was done with 32 entries.) |
-| Get travel time data during peak hours | 5 hours | medium | Janine | | |
+| Get travel time data during peak hours | 5 hours | medium | Janine | Mostly done | Travel time is calculated, notebook still needs to be cleaned |
 
