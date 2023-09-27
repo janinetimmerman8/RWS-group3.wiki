@@ -9,3 +9,4 @@ Project Owner: Syakal
 | Identify ethical implementation on the assignment | 2 hours | high | Syakal |  |  |
 | Continue to work on optimisation method (frequency based) | 2 hours | high | Syakal |  |  |
 | Clean up and finish travel time notebook for peak hours| 4 hours | high | Janine |  |  |
+| Combine the network X with the optimizer to update the calculation method fot travel time| 4 hours | high | Chen |  |  |
