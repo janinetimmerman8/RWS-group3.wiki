@@ -8,3 +8,4 @@ Project Owner: Syakal
 | Process feedback original backlog | 3 hours | high |  Janine |  |  |
 | Identify ethical implementation on the assignment | 2 hours | high | Syakal |  |  |
 | Continue to work on optimisation method (frequency based) | 2 hours | high | Syakal |  |  |
+| Clean up and finish travel time notebook for peak hours| 4 hours | high | Janine |  |  |
