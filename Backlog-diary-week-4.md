@@ -7,3 +7,4 @@ Project Owner: Syakal
 | Add work to submission notebook | 8 hours | high |  Everyone |  |  |
 | Process feedback original backlog | 3 hours | high |  Janine |  |  |
 | Identify ethical implementation on the assignment | 2 hours | high | Syakal |  |  |
+| Continue to work on optimisation method (frequency based) | 2 hours | high | Syakal |  |  |
