@@ -4,7 +4,7 @@ Sprint planning on Wednesday 20-9
 
 | Activity  | Time | Priority | Responsible | Done | Remarks |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-|Continue finishing tasks from week 2 | 20 hours | high |  Everyone |  |  
+|Continue finishing tasks from week 2 | 20 hours | high |  Everyone | |  
 | Explore the first optimization method (frequency based) | 20 hours | high | Syakal | Mostly Done | Notebook needs to be cleaned and add simulation idea for the visualisation later |
 | Explore the second optimization method (machine learning) with Chen| 20 hours | high | Joey | In prograss | Have applied the DBSCAN method to ensure the cluster centroid point but still need to associate travel time with the location of centroid point |
 | Explore the second optimization method (machine learning) with Joey| 20 hours | high | Chen| In prograss | Modify the idea of machine learning and build the initial optimizer which use the coordinates as the input and calculate the travel time simply based on the straight distance |
