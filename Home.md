@@ -60,13 +60,21 @@ If a task is completed it will be marked as done. When there are still things mi
 | 7 | Make descriptive statistics & visualizations of the incident data | 10 hours | 3 | Must have | Honghao Zhao, Joey Yan | Done | |
 | 8 | Filter data about maximum speed | 10 hours | 4 | Must have | Janine | Done | |
 | 9 | Explore frequency based optimization | 20 hours | 2 | Must have | Syakal | Mostly done | Notebook needs to be cleaned and add simulation idea for the visualisation later |
-| 10 | Explore machine learning optimization | 20 hours | 2 | Must have | Chen, Joey |
-Mostly done | Modify the idea of machine learning and build the initial optimizer which use the coordinates as the input and calculate the travel time simply based on the straight distance. |
+| 10 | Explore machine learning optimization | 20 hours | 2 | Must have | Chen, Joey | Mostly done | Modify the idea of machine learning and build the initial optimizer which use the coordinates as the input and calculate the travel time simply based on the straight distance. |
 | 11 | Calculate minimum travel time based on max speed data | 8 hours | 8 | Must have | Janine | Done | Made some assumptions to fill in missing data |
 | 12 | Create an updated NetworkX graph and file | 3 hours | 11 | Must have | Janine | Done | |
 | 13 | Implement frequency based optimization | 20 hours | 9, 12 | Must have | Syakal | | |
-| 14 | Combine the network X with the machine learning optimizer to update the calculation method for travel time | 4 hours | 10, 12 | Must have | Chen | | | 
-| | Estimate travel time during peak hours | 8 hours | 11 | Should have | Janine | Done |
+| 14 | Combine the network X with the machine learning optimizer to update the calculation method for travel time | 4 hours | 10, 12 | Must have | Chen | | |
+| 15 | Implement machine learning optimization | 20 hours | 10, 14 | Must have | Chen | | |
+| 16 | Clean up and combine notebooks for the mid term | 8 hours | | Must have | Everyone | | File size cannot be too large |
+| 17 | Process feedback original backlog | 3 hours | | Must have | Janine | | |
+| 18 | Identify ethical implementation on the assignment | 2 hours | | Must have | Syakal | | |
+| 19 | Make dashboard / data story and visualizations | 30 hours | 13, 15 | Must have | | | |
+| 20 | Estimate travel time during peak hours | 8 hours | 11 | Should have | Janine | Done | |
+| 21 | Find optimum number of road inspectors | 8 hours | 13, 15 | Should have | | | |
+| 22 | Analyze different incident types and characteristics | 10 hours | 13, 15 | Could have | | | |
+| 23 | Estimate travel time during different weather patterns | 5 hours | 11, 20 | Could have | | | |
+| 24 | Estimate travel time during weekend and weekdays | 5 hours | 11, 20, | 5 hours | Could have | | | |
 
 
 ## Backlog - first version (7-9-2023)
