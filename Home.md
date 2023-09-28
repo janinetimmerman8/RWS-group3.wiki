@@ -33,7 +33,25 @@ What are the optimum locations for road inspectors to reach incidents as fast as
 - Anaconda
 - Data story / dashboard platform
 
+## Sprint planning
+ There is a sprint meeting every week, normally on Wednesday around 15.45.
 
+Project owners:
+- Week 2: Janine
+- Week 3: Joey
+- Week 4: Syakal
+- Week 5: ...
+
+## Backlog - updated version (28-9-2023)
+The prerequisite column shows which tasks should be completed before starting on that particular task. 
+
+Priority will be defined as Must have, Should have and Could have.
+If a task is completed it will be marked as done. When there are still things missing or a task cannot be completed yet, an explanation should be added to the remarks - column
+
+
+| No. | Activity | Time | Prerequisite | Priority | Responsible | Done | Remarks
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1 | Get familiar with using git/ set up environment | 8 hours | | | Everyone | Done | |
 
 ## Backlog - first version (7-9-2023)
 | Activity  | Time | Priority | Responsible |
