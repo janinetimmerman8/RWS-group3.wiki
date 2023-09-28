@@ -51,7 +51,12 @@ If a task is completed it will be marked as done. When there are still things mi
 
 | No. | Activity | Time | Prerequisite | Priority | Responsible | Done | Remarks
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 | Get familiar with using git/ set up environment | 8 hours | | | Everyone | Done | |
+| 1 | Get familiar with using git/ set up environment | 8 hours | - | Must have | Everyone | Done | |
+| 2 | Explore different optimization methods | 4 hours | - | Must have | Syakal, Chen | Done | Decided on using frequency based optimization and machine learning |
+| 3 | Filter incident data | 10 hours | - | Must have | Honghao Zhao, Joey Yan | Done | |
+| 4 | Find open source (speed) data to use in calculating average travel time | 6 hours | | Must have | Janine | Done | Difficult to find the right data, did find data about maximum speed and traffic intensities |
+| 5 | Make descriptive statistics & visualizations of the incident data | 10 hours | 3 | Must have | Honghao Zhao, Joey Yan | Done | |
+| 6 | Filter data about maximum speed | 10 hours | 4 | Must have | Janine | Done | |
 
 ## Backlog - first version (7-9-2023)
 | Activity  | Time | Priority | Responsible |
