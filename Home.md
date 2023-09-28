@@ -74,23 +74,4 @@ If a task is completed it will be marked as done. When there are still things mi
 | 21 | Find optimum number of road inspectors | 8 hours | 13, 15 | Should have | | | |
 | 22 | Analyze different incident types and characteristics | 10 hours | 13, 15 | Could have | | | |
 | 23 | Estimate travel time during different weather patterns | 5 hours | 11, 20 | Could have | | | |
-| 24 | Estimate travel time during weekend and weekdays | 5 hours | 11, 20, | 5 hours | Could have | | | |
-
-
-## Backlog - first version (7-9-2023)
-| Activity  | Time | Priority | Responsible |
-| ------------- | ------------- | ------------- | ------------- |
-| Get familiar with using git/ set up environment | 8 hours | high | PO and team |
-| Explore different optimization methods  | 20 hours  | high  | P3 |
-| Implement the best optimization method  | 20 hours | high | P3  |
-| Filter the data  | 10 hours | high | P1  |
-| Make descriptive statistics of the data  | 3 hours | medium  | P1  |
-| Find the necessary open source data  | 1 hours | high  | P1  |
-| Get average travel times of road sections during different part of the day  | 20 hours | high | P2  |
-| Get average travel times of road sections during different weather patterns  | 5 hours | medium | P2  |
-| Get average travel times of road sections during weekend and weekdays  | 5 hours | medium | P2  |
-| Find the optimum number of road inspectors  | 10 hours | medium | P3  |
-| Implement fixed and moving road inspector  | 20 hours | medium | P4  |
-| Analyze different incident types and characteristics |  | low |   |
-| Visualize the data  | 30 hours | high | PO  |
-| Make the data story  | 30 hours | high | PO  |
+| 24 | Estimate travel time during weekend and weekdays | 5 hours | 11, 20 | Could have | | | |
