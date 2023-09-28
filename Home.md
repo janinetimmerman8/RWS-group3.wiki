@@ -7,7 +7,6 @@ What are the optimum locations for road inspectors to reach incidents as fast as
 ### Sub questions
 - What are the best optimisation methods to locate the road inspectors to reach the incidents?
 - What kind of different scenarios could be classified?
-- To what extent should the inspectors have fixed base locations or be moved around at different times?
 - How many inspectors should be introduced to the network in total to ensure every incident has at least one inspector?
 
 
@@ -18,9 +17,11 @@ What are the optimum locations for road inspectors to reach incidents as fast as
   - Ending time of incidents
   - Location longitude
   - Location latitude
-  - Highway where incidents have occured
+  - Highway where incidents have occurred
 - Road network data:
   - Shape files of road network
+  - Maximum speed of road sections
+  - Traffic intensity data
 - Weather data
 - Road inspector location data
 
