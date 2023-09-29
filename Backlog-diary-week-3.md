@@ -4,7 +4,7 @@ Sprint planning on Wednesday 20-9
 
 | Activity  | Time | Priority | Responsible | Done | Remarks |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-|Continue finishing tasks from week 2 | 20 hours | high |  Everyone | |  
+|Continue finishing tasks from week 2 | 20 hours | Must have |  Everyone | |  
 | Explore the first optimization method (frequency based) | 20 hours | Must have | Syakal | Mostly Done | Notebook needs to be cleaned and add simulation idea for the visualisation later |
 | Continue data filtering, analysis, and visualization | 2 hours | Must have | Joey | Done | Analyze data more maybe some conclusions are not useful for predicting incidents after that, some irrelevant findings just be documented in the notebook  |
 | Explore the second optimization method (machine learning) with Chen| 20 hours | Must have | Joey | In prograss | Have applied the DBSCAN method to ensure the cluster centroid point but still need to associate travel time with the location of centroid point |
