@@ -5,7 +5,7 @@ Project Owner: Syakal
 | Activity  | Time | Priority | Responsible | Done | Remarks |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Add work to submission notebook | 8 hours | Must have |  Everyone |  |  |
-| Process feedback original backlog | 3 hours | Must have |  Janine |  |  |
+| Process feedback original backlog | 3 hours | Must have |  Janine | Done |  |
 | Identify ethical implementation on the assignment | 2 hours | Must have | Syakal |  |  |
 | Continue to work on optimisation method (frequency based) | 2 hours | Must have | Syakal |  |  |
 | Clean up and finish travel time notebook for peak hours| 4 hours | Should have | Janine | Done | Each road section has now minimum travel time and peak hour travel time estimations |
