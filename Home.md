@@ -68,7 +68,7 @@ If a task is completed it will be marked as done. When there are still things mi
 | 15 | Implement machine learning optimization | 20 hours | 10, 14 | Must have | Chen | | |
 | 16 | Clean up and combine notebooks for the mid term | 8 hours | | Must have | Everyone | | File size cannot be too large |
 | 17 | Process feedback original backlog | 3 hours | | Must have | Janine | Done | |
-| 18 | Identify ethical implementation on the assignment | 2 hours | | Must have | Syakal | | |
+| 18 | Identify ethical implementation on the assignment | 2 hours | | Must have | Syakal | In progress | |
 | 19 | Make dashboard / data story and visualizations | 30 hours | 13, 15 | Must have | | | |
 | 20 | Estimate travel time during peak hours | 8 hours | 11 | Should have | Janine | Done | |
 | 21 | Find optimum number of road inspectors | 8 hours | 13, 15 | Should have | | | |
