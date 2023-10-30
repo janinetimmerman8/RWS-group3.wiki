@@ -3,4 +3,4 @@ Project Owner: Henry
 | Activity  | Time | Priority | Responsible | Done | Remarks |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Improve travel time function | 4 hours | Should have | Janine | Done | Now peak hours can be calculated. Besides that, some visualizations are added |
-| Work on dashboard visualizations | 6 hours | Must have | Janine | In progress | Dashboard not yet finished |
+| Work on dashboard visualizations | 6 hours | Must have | Janine | In progress | Use results of algorithms to work on dashboard. Dashboard not yet finished |
