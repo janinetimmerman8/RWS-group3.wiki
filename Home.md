@@ -31,7 +31,7 @@ What are the optimum locations for road inspectors to reach incidents as fast as
 - Visual Studio
 - Python
 - Anaconda
-- Data story / dashboard platform
+- Streamlit
 
 ## Sprint planning
  There is a sprint meeting every week, normally on Wednesday around 15.45.
